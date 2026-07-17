@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Wedding of Zuboiliadi & Sarah Nadia</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Playfair+Display:wght@100..900&display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind Configuration -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#eae8e7",
+                        "on-primary-fixed": "#161f00",
+                        "on-error": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#2c2d28",
+                        "secondary": "#735c00",
+                        "primary-fixed": "#d9eaa3",
+                        "on-primary-fixed-variant": "#3e4c16",
+                        "primary-container": "#8a9a5b",
+                        "surface-bright": "#fbf9f8",
+                        "secondary-fixed": "#ffe088",
+                        "tertiary-container": "#94948d",
+                        "on-primary-container": "#253000",
+                        "on-surface": "#1b1c1c",
+                        "surface-variant": "#e4e2e2",
+                        "inverse-surface": "#303030",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#fed65b",
+                        "secondary-fixed-dim": "#e9c349",
+                        "tertiary-fixed": "#e4e3db",
+                        "outline": "#76786b",
+                        "on-surface-variant": "#46483c",
+                        "on-secondary-container": "#745c00",
+                        "surface-container-low": "#f5f3f3",
+                        "surface-dim": "#dbd9d9",
+                        "on-background": "#1b1c1c",
+                        "on-tertiary-fixed-variant": "#474742",
+                        "inverse-primary": "#bdce89",
+                        "tertiary": "#5f5f59",
+                        "background": "#fbf9f8",
+                        "surface-container": "#efeded",
+                        "on-primary": "#ffffff",
+                        "primary-fixed-dim": "#bdce89",
+                        "surface-tint": "#56642b",
+                        "surface": "#fbf9f8",
+                        "outline-variant": "#c6c8b8",
+                        "tertiary-fixed-dim": "#c8c7bf",
+                        "surface-container-highest": "#e4e2e2",
+                        "on-secondary-fixed-variant": "#574500",
+                        "primary": "#56642b",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#1b1c17",
+                        "on-secondary-fixed": "#241a00",
+                        "inverse-on-surface": "#f2f0f0",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-gap-md": "32px",
+                        "stack-gap-lg": "64px",
+                        "unit": "8px",
+                        "stack-gap-sm": "16px",
+                        "container-padding-mobile": "24px",
+                        "container-padding-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-caps": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fbf9f8;
+            /* Ivory Base */
+            color: #1b1c1c;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .soft-shadow {
+            box-shadow: 0 10px 30px rgba(86, 100, 43, 0.08);
+        }
+
+        .gold-border {
+            border: 1px solid #e9c349;
+        }
+
+        /* Glassmorphism for floating UI */
+        .glass-nav {
+            background: rgba(251, 249, 248, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- Top Navigation Bar (Shared Component Anchor) -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md flex items-center justify-between px-container-padding-mobile py-4 flat no shadows transition-all duration-300 ease-in-out">
+        <span class="font-display-lg-mobile text-display-lg-mobile text-primary tracking-tighter">Z & S</span>
+        <button class="text-primary hover:opacity-80 transition-opacity">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </nav>
+    <!-- Overlay Screen (Initial State) -->
+    <div class="fixed inset-0 z-[100] bg-surface flex flex-col items-center justify-center px-container-padding-mobile text-center transition-transform duration-1000 ease-in-out"
+        id="invitation-overlay">
+        <div class="mb-stack-gap-md">
+            <p class="font-label-caps text-label-caps text-on-surface-variant mb-unit tracking-widest">THE WEDDING OF
+            </p>
+            <h1 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-4">Zuboiliadi & Sarah Nadia</h1>
+        </div>
+        <div
+            class="w-full aspect-[3/4] max-w-[300px] rounded-full overflow-hidden mb-stack-gap-md soft-shadow border-4 border-surface-container">
+            <img class="w-full h-full object-cover"
+                data-alt="A romantic high-end Islamic wedding portrait of a Muslim couple in a lush garden setting during golden hour. The bride is wearing an elegant white hijab and dress. The image has a soft-focus background with sage green foliage and warm, ethereal lighting."
+                src="cover.png?v=2" />
+        </div>
+        <button
+            class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-caps text-label-caps tracking-widest hover:opacity-90 transition-all flex items-center gap-2 soft-shadow"
+            onclick="openInvitation()">
+            BUKA UNDANGAN
+            <span class="material-symbols-outlined text-[18px]">drafts</span>
+        </button>
+    </div>
+    <!-- Main Content Canvas -->
+    <main class="pt-24 overflow-x-hidden" id="main-content">
+        <!-- Hero Section -->
+        <section
+            class="min-h-screen flex flex-col items-center justify-center px-container-padding-mobile text-center relative py-stack-gap-lg">
+            <div class="reveal">
+                <p class="font-label-caps text-label-caps text-secondary mb-4">SAVE THE DATE</p>
+                <h2 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-2">Zuboiliadi & Sarah Nadia
+                </h2>
+                <p class="font-headline-sm text-headline-sm text-on-surface-variant italic mb-stack-gap-md">27 Agustus
+                    2026</p>
+            </div>
+            <!-- Floral Divider -->
+            <div class="reveal py-8">
+                <svg class="text-primary opacity-40" fill="none" height="40" viewbox="0 0 120 40" width="120"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 20C40 20 50 10 60 20C70 30 80 20 110 20" stroke="currentColor" stroke-linecap="round"
+                        stroke-width="1"></path>
+                    <circle cx="60" cy="20" fill="currentColor" r="3"></circle>
+                </svg>
+            </div>
+            <div class="reveal w-full max-w-md px-4">
+                <div class="aspect-[4/5] rounded-[32px] overflow-hidden soft-shadow gold-border p-2 bg-white">
+                    <img class="w-full h-full object-cover rounded-[24px]"
+                        data-alt="A close-up aesthetic shot of a Muslim bride and groom's hands intertwined. The bride's hand features delicate henna designs. Both are wearing elegant gold wedding bands. The background is soft ivory fabric intertwined with subtle sage green leaf patterns."
+                        src="hands.png?v=2" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Event Details Section -->
+        <section class="py-stack-gap-lg px-container-padding-mobile text-center">
+            <div class="reveal mb-stack-gap-md">
+                <p class="font-label-caps text-label-caps text-secondary tracking-widest mb-2">THE CELEBRATION</p>
+                <h2 class="font-display-lg-mobile text-display-lg-mobile text-primary">Walimatul Ursy</h2>
+            </div>
+            <div
+                class="reveal bg-white rounded-[32px] soft-shadow border border-outline-variant p-8 max-w-md mx-auto mb-stack-gap-md">
+                <div class="mb-6">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-2">calendar_today</span>
+                    <p class="font-headline-sm text-headline-sm text-primary">Kamis, 27 Agustus 2026</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Pukul 10:00 WIB - Selesai</p>
+                </div>
+                <div class="mb-8">
+                    <span class="material-symbols-outlined text-primary text-4xl mb-2">location_on</span>
+                    <p class="font-body-lg text-body-lg text-on-surface font-semibold">Rumah Mempelai Wanita</p>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Paloh Gadeng, Kec. Dewantara,<br />Aceh
+                        Utara</p>
+                </div>
+                <div class="w-full aspect-video rounded-2xl overflow-hidden mb-6 border border-surface-variant">
+                    <div class="w-full h-full bg-cover bg-center flex items-center justify-center"
+                        data-location="Kedai Atra Poe, Paloh Gadeng, Aceh Utara"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD1-yZHkYtXEWiRW9MXFDdTQbFA-SoV4pSZEUeGbf8rx6a4lH9fBNLMBLkEDh4eWyOLWwuFcFPlisrdfGqYArfmP6ykzW_z3zuFqae1TBHHBpxd387mDXW9UcHRkeCP4QJ9JmL64RqX7gyE9xrYS9z2NDOAyDmWuzmHXjS0EmtT7geOj0mZr4p6a6BO5Kr4_101TV0a2LIp4sFu_ZtvQY4Tq0a9q2WCP3BK3ZBbdMMRWGEbWZjZm08yxvRPcs3b4gmcEDOskDkHNIM')">
+                        <div class="bg-white/80 backdrop-blur-sm p-4 rounded-xl shadow-lg text-primary">
+                            <span class="material-symbols-outlined text-3xl">map</span>
+                            <p class="text-[10px] font-bold">MAP PREVIEW</p>
+                        </div>
+                    </div>
+                </div>
+                <a class="inline-flex items-center gap-2 bg-surface text-primary border border-primary px-8 py-3 rounded-full font-label-caps text-label-caps hover:bg-primary hover:text-white transition-all"
+                    href="https://maps.google.com/?q=627F+GGV,+Paloh+Gadeng,+Kec.+Dewantara,+Kabupaten+Aceh+Utara,+Aceh+24184"
+                    target="_blank">
+                    LIHAT LOKASI
+                    <span class="material-symbols-outlined text-[18px]">open_in_new</span>
+                </a>
+            </div>
+        </section>
+        <!-- Digital Gift Section -->
+        <section class="bg-primary/5 py-stack-gap-lg px-container-padding-mobile">
+            <div class="max-w-md mx-auto text-center">
+                <div class="reveal mb-stack-gap-md">
+                    <h2 class="font-headline-md text-headline-md text-primary">Amplop Digital</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant mt-2 px-6">Doa restu Anda adalah hadiah
+                        terindah bagi kami. Namun jika Anda ingin memberikan tanda kasih, dapat melalui:</p>
+                </div>
+                <div
+                    class="reveal bg-white p-10 rounded-[32px] soft-shadow gold-border relative overflow-hidden bg-gradient-to-b from-white to-surface">
+                    <!-- Subtle pattern -->
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <span class="material-symbols-outlined text-6xl">account_balance_wallet</span>
+                    </div>
+                    <div class="relative z-10 flex flex-col items-center">
+                        <div
+                            class="h-12 w-12 bg-primary/10 rounded-full flex items-center justify-center mb-6 text-primary">
+                            <span class="material-symbols-outlined text-2xl">favorite</span>
+                        </div>
+                        <p class="font-label-caps text-label-caps text-secondary mb-2">BANK SYARIAH INDONESIA (BSI)</p>
+                        <p class="font-headline-md text-headline-md text-primary mb-2 tracking-widest" id="acc-number">
+                            7182780167</p>
+                        <p class="font-body-lg text-body-lg text-on-surface font-semibold mb-8">a.n Sarah Nadia</p>
+                        <button
+                            class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-caps text-label-caps flex items-center justify-center gap-2 mx-auto hover:scale-105 active:scale-95 shadow-md transition-all"
+                            onclick="copyToClipboard('7182780167')">
+                            <span class="material-symbols-outlined text-[18px]">content_copy</span>
+                            SALIN NOMOR
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer (Shared Component Anchor) -->
+        <footer
+            class="bg-surface py-stack-gap-lg flex flex-col items-center gap-stack-gap-sm px-container-padding-mobile text-center">
+            <div class="reveal py-8">
+                <svg class="text-primary opacity-40 rotate-180" fill="none" height="40" viewbox="0 0 120 40" width="120"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path d="M10 20C40 20 50 10 60 20C70 30 80 20 110 20" stroke="currentColor" stroke-linecap="round"
+                        stroke-width="1"></path>
+                    <circle cx="60" cy="20" fill="currentColor" r="3"></circle>
+                </svg>
+            </div>
+            <p class="font-body-lg text-body-lg text-primary italic max-w-xs mx-auto mb-4">"Dan di antara tanda-tanda
+                kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri, supaya kamu cenderung
+                dan merasa tenteram kepadanya."</p>
+            <h2 class="font-display-lg-mobile text-display-lg-mobile text-primary">Zuboiliadi & Sarah Nadia</h2>
+
+            <p class="font-body-md text-body-md text-on-surface-variant mt-stack-gap-sm opacity-60">© 2024 Zuboiliadi &
+                Sarah Nadia. Built with love.</p>
+        </footer>
+    </main>
+    <!-- Floating Audio Control -->
+    <div class="fixed bottom-6 right-6 z-[60]">
+        <button
+            class="w-12 h-12 bg-white/90 backdrop-blur-sm rounded-full soft-shadow flex items-center justify-center text-primary gold-border animate-pulse"
+            id="audio-toggle">
+            <span class="material-symbols-outlined">music_note</span>
+        </button>
+    </div>
+    <!-- Background Audio -->
+    <audio id="bg-music" loop>
+        <!-- Romantic Nasyid Walimah -->
+        <source src="nasyid_walimah.mp3" type="audio/mpeg">
+    </audio>
+    <!-- Micro-interactions Script -->
+    <script>
+        function openInvitation() {
+            const overlay = document.getElementById('invitation-overlay');
+            overlay.style.transform = 'translateY(-100%)';
+            document.body.classList.remove('overflow-hidden');
+
+            // Play background music
+            const bgMusic = document.getElementById('bg-music');
+            bgMusic.play().catch(e => console.log('Audio autoplay blocked'));
+            isPlaying = true;
+            document.getElementById('audio-toggle').querySelector('.material-symbols-outlined').innerText = 'music_note';
+            document.getElementById('audio-toggle').classList.add('animate-pulse');
+
+            // Trigger animation for the hero section
+            setTimeout(() => {
+                revealElements();
+            }, 500);
+        }
+
+        // Scroll Reveal Logic
+        function revealElements() {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', revealElements);
+
+        // Copy to clipboard function
+        function copyToClipboard(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Nomor rekening berhasil disalin!');
+            });
+        }
+
+        // Audio toggle control
+        let isPlaying = false;
+        document.getElementById('audio-toggle').addEventListener('click', function () {
+            const bgMusic = document.getElementById('bg-music');
+            isPlaying = !isPlaying;
+
+            if (isPlaying) {
+                bgMusic.play();
+                this.classList.add('animate-pulse');
+                this.querySelector('.material-symbols-outlined').innerText = 'music_note';
+            } else {
+                bgMusic.pause();
+                this.classList.remove('animate-pulse');
+                this.querySelector('.material-symbols-outlined').innerText = 'music_off';
+            }
+        });
+
+        // Initialize state
+        document.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('overflow-hidden');
+        });
+    </script>
+</body>
+
+</html>
